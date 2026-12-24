@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "Qwen4-35B-A3B-Unbound-NVFP4-PLE-Q8_0.basalt",
+      "alias": "unbound",
+      "gpu": 0,
+      "kv": "int8",
+      "max-context": 262144
+    }
+  ],
+  "engine": {
+    "fit-max-tokens": true
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8090
+  }
+}
